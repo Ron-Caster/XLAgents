@@ -1,0 +1,5 @@
+name,triggers,response,description
+greeting,hello;hi;hey,Hello! How can I help you today?,Simple greeting
+hours,what time;open hours;working hours,We are open 9am-5pm Monday to Friday.,Business hours info
+farewell,bye;goodbye;see you,Goodbye — have a great day!,Simple farewell
+fallback,__FALLBACK__,I'm sorry, I didn't understand that. I can help you with greetings or provide our business hours. Please try asking something else!,Default fallback response when no tool matches
